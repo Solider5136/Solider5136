@@ -3,6 +3,7 @@
 <img src="./banner.svg" width="100%" alt="Jean Pierre Gutierrez"/>
 <br/>
 <img src="https://github.com/user-attachments/assets/098d30db-bc40-4aca-8a01-0cc7df9b6e4a" width="150" alt="Elden Ring"/>
+<img src="https://github.com/user-attachments/assets/0d91a983-8615-470b-ae71-b49a3e748ce3" width="150" alt="Monster Hunter"/>
 </div>
 
 ## ⌨️ About Me
