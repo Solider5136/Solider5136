@@ -2,7 +2,7 @@
 <div align="center">
 <img src="./banner.svg" width="100%" alt="Jean Pierre Gutierrez"/>
 <br/>
-<img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="300"/>
+<img src="https://github.com/user-attachments/assets/098d30db-bc40-4aca-8a01-0cc7df9b6e4a" width="150" alt="Elden Ring"/>
 </div>
 
 ## ⌨️ About Me
