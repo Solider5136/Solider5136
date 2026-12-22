@@ -1,10 +1,10 @@
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,20,14,5&height=220&section=header&text=Jean Pierre&fontSize=55&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full+Stack+Engineer&descAlignY=58" width="100%"/>
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&pause=2000&color=38BDF8&center=true&vCenter=true&width=600&lines=Frontend+%2B+Backend+%2B+Cloud+%3D+🚀;Building+products+people+love;Frontend Web Developer (React & Tailwind CSS) | Software Engineering Student" alt="Dashboard Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&animation=fadeIn&fontAlignY=38&fontAlign=50" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F75C7E&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Hi+there!+I'm+Jean Pierre+👋;I'm+a+Frontend Developer;Frontend Web Developer (React & Tailwind CSS) | Software Engineering Student" alt="Typing SVG"/>
+<br/>
 <img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="300"/>
 </div>
-
 
 
 ## ⌨️ About Me
