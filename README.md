@@ -12,7 +12,12 @@
 
 ## ⌨️ About Me
 
-💻 Desarrollador Web Frontend especializado en React, JavaScript y Tailwind CSS. Egresado técnico de SENATI y estudiante de Ingeniería de Software en la UTP, enfocado en crear interfaces modernas, responsivas y de alto rendimiento.
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Frontend%20Developer%3BFrontend%20Web%20Developer%20(React%20%26%20Tailwind%20CSS)%20%7C%20Software%20Engineering%20Student%3BBuilding%20Modern%20Frontend%20Apps%20with%20React%20%26%20Tailwind%20CSS" alt="Typing SVG" />
+  </a>
+</p>
+
 
 ## 🤝 Connect with me
 
