@@ -1,13 +1,7 @@
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header" width="100%" alt="Banner"/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F75C7E&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Hi+there!+I%27m+Jean+Pierre+%F0%9F%91%8B;I%27m+a+Frontend+Developer" alt="Hi there! I'm Jean Pierre"/>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="300" alt="Developer"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Jean Pierre&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Frontend Web Developer (React & Tailwind CSS) | Software Engineering Student&descAlignY=55" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Jean Pierre+👋;Frontend Developer;Frontend Web Developer (React & Tailwind CSS) | Software Engineering Student" alt="Typing SVG"/>
 </div>
 
 ## ⌨️ About Me
