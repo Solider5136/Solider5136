@@ -2,10 +2,7 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header" width="100%" alt="Banner"/>
-
-<h1>Hi there! I'm Jean Pierre 👋</h1>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=700&lines=Frontend+Web+Developer;React+%26+Tailwind+CSS;Software+Engineering+Student" alt="Frontend Web Developer"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F75C7E&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Hi+there!+I%27m+Jean+Pierre+%F0%9F%91%8B;I%27m+a+Frontend+Developer" alt="Hi there! I'm Jean Pierre"/>
 
 <br/>
 
