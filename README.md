@@ -2,8 +2,7 @@
 <div align="center">
 <img src="./banner.svg" width="100%" alt="Jean Pierre Gutierrez"/>
 <br/>
-<img src="https://github.com/user-attachments/assets/098d30db-bc40-4aca-8a01-0cc7df9b6e4a" width="150" alt="Elden Ring"/>
-<img src="https://github.com/user-attachments/assets/0d91a983-8615-470b-ae71-b49a3e748ce3" width="150" alt="Monster Hunter"/>
+<table align="center"> <tr> <td width="22%" align="center"> <img src="https://github.com/user-attachments/assets/098d30db-bc40-4aca-8a01-0cc7df9b6e4a" width="150" alt="Elden Ring"/> </td> <td width="56%" align="center"> <p>⚔️ ✦ 🐉 ✦ ⚔️</p> <h3>Software Engineering · UTP</h3> <p><i>A hunter of bugs, building the web one quest at a time</i></p> <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,php,laravel" alt="Lenguajes y frameworks"/> <br/> <img src="https://skillicons.dev/icons?i=git,github,mysql" alt="Herramientas"/> <br/> <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" alt="Axios"/> </td> <td width="22%" align="center"> <img src="https://github.com/user-attachments/assets/0d91a983-8615-470b-ae71-b49a3e748ce3" width="150" alt="Monster Hunter"/> </td> </tr> </table>
 </div>
 
 ## ⌨️ About Me
@@ -24,24 +23,11 @@
 
 </div>
 
-## 🛠️ Technologies & Tools
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,php,laravel" alt="Lenguajes y frameworks"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,mysql" alt="Herramientas"/>
-<br/>
-<img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" alt="Axios"/>
-
-</div>
 
 ## 📊 My GitHub Stats
 
 <div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=Solider5136&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="Stats"/>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Solider5136&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages"/>
 <br/>
 <img src="https://streak-stats.demolab.com?user=Solider5136&theme=tokyonight&hide_border=true" width="60%" alt="Racha"/>
 
